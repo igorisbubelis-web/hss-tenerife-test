@@ -1,6 +1,6 @@
 FROM python:3.12-alpine
 WORKDIR /app
-COPY index.html ./index.html
+COPY index.html hss-chat.js server.py ./
 COPY *.webp ./catalog/
-RUN ls -l ./catalog/
-CMD ["sh", "-c", "python -m http.server ${PORT:-8080} --bind 0.0.0.0"]
+EXPOSE 8080
+CMD ["python", "server.py"]
