@@ -1,0 +1,195 @@
+{
+  "rent": [
+    {
+      "index": 0,
+      "id": "portable-ac",
+      "path": "catalog/portable-ac.webp"
+    },
+    {
+      "index": 1,
+      "id": "dehumidifier",
+      "path": "catalog/dehumidifier.webp"
+    },
+    {
+      "index": 2,
+      "id": "ceramic-heater",
+      "path": "catalog/ceramic-heater.webp"
+    },
+    {
+      "index": 3,
+      "id": "travel-cot",
+      "path": "catalog/travel-cot.webp"
+    },
+    {
+      "index": 4,
+      "id": "travel-stroller",
+      "path": "catalog/travel-stroller.webp"
+    },
+    {
+      "index": 5,
+      "id": "beach-set",
+      "path": "catalog/beach-set.webp"
+    },
+    {
+      "index": 6,
+      "id": "cargo-wagon",
+      "path": "catalog/cargo-wagon.webp"
+    },
+    {
+      "index": 7,
+      "id": "shopping-trolley",
+      "path": "catalog/shopping-trolley.webp"
+    }
+  ],
+  "job": [
+    {
+      "index": 0,
+      "id": "furniture-assembly",
+      "path": "catalog/furniture-assembly.webp"
+    },
+    {
+      "index": 1,
+      "id": "tv-mount",
+      "path": "catalog/tv-mount.webp"
+    },
+    {
+      "index": 2,
+      "id": "picture-mirror",
+      "path": "catalog/picture-mirror.webp"
+    },
+    {
+      "index": 3,
+      "id": "lock-repair",
+      "path": "catalog/lock-repair.webp"
+    },
+    {
+      "index": 4,
+      "id": "plumbing",
+      "path": "catalog/plumbing.webp"
+    },
+    {
+      "index": 5,
+      "id": "appliance-hookup",
+      "path": "catalog/appliance-hookup.webp"
+    },
+    {
+      "index": 6,
+      "id": "curtain-rod",
+      "path": "catalog/curtain-rod.webp"
+    },
+    {
+      "index": 7,
+      "id": "shelves",
+      "path": "catalog/shelves.webp"
+    },
+    {
+      "index": 8,
+      "id": "silicone",
+      "path": "catalog/silicone.webp"
+    },
+    {
+      "index": 9,
+      "id": "door-window-adjust",
+      "path": "catalog/door-window-adjust.webp"
+    },
+    {
+      "index": 10,
+      "id": "painting",
+      "path": "catalog/painting.webp"
+    },
+    {
+      "index": 11,
+      "id": "furniture-repair",
+      "path": "catalog/furniture-repair.webp"
+    }
+  ],
+  "period": [
+    {
+      "index": 0,
+      "id": "weekday-morning",
+      "path": "catalog/weekday-morning.webp"
+    },
+    {
+      "index": 1,
+      "id": "weekday-midday",
+      "path": "catalog/weekday-midday.webp"
+    },
+    {
+      "index": 2,
+      "id": "weekday-evening",
+      "path": "catalog/weekday-evening.webp"
+    },
+    {
+      "index": 3,
+      "id": "weekend-day",
+      "path": "catalog/weekend-day.webp"
+    },
+    {
+      "index": 4,
+      "id": "weekend-evening",
+      "path": "catalog/weekend-evening.webp"
+    },
+    {
+      "index": 5,
+      "id": "urgent-hourly",
+      "path": "catalog/urgent-hourly.webp"
+    }
+  ],
+  "care": [
+    {
+      "index": 0,
+      "id": "care-hourly",
+      "path": "catalog/care-hourly.webp"
+    },
+    {
+      "index": 1,
+      "id": "inspection",
+      "path": "catalog/inspection.webp"
+    },
+    {
+      "index": 2,
+      "id": "keys",
+      "path": "catalog/keys.webp"
+    },
+    {
+      "index": 3,
+      "id": "airing",
+      "path": "catalog/airing.webp"
+    },
+    {
+      "index": 4,
+      "id": "arrival-prep",
+      "path": "catalog/arrival-prep.webp"
+    },
+    {
+      "index": 5,
+      "id": "contractor-supervision",
+      "path": "catalog/contractor-supervision.webp"
+    },
+    {
+      "index": 6,
+      "id": "emergency",
+      "path": "catalog/emergency.webp"
+    },
+    {
+      "index": 7,
+      "id": "photo-report",
+      "path": "catalog/photo-report.webp"
+    },
+    {
+      "index": 8,
+      "id": "basic",
+      "path": "catalog/basic.webp"
+    },
+    {
+      "index": 9,
+      "id": "standard",
+      "path": "catalog/standard.webp"
+    },
+    {
+      "index": 10,
+      "id": "premium",
+      "path": "catalog/premium.webp"
+    }
+  ]
+}
