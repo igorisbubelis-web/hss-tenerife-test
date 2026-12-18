@@ -1,4 +1,5 @@
-FROM nginx:alpine
-COPY . /usr/share/nginx/html/
-EXPOSE 80
-CMD ["nginx", "-g", "daemon off;"]
+FROM python:3.12-alpine
+WORKDIR /app
+COPY index.html ./index.html
+COPY catalog ./catalog
+CMD ["sh", "-c", "python -m http.server ${PORT:-8080} --bind 0.0.0.0"]

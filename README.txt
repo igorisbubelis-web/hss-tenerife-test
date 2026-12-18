@@ -1,1 +1,1 @@
-HSS V0.6.10 MOBILE TEST. Local demo only. Responsive layout; pricing and order logic retained.
+HSS alpha32 – TEST ONLY. Railway: deploy this directory as build root using Dockerfile, only existing HSS test service. Do not deploy commercially or use real data. Local test: python -m http.server 8080; open http://localhost:8080. Keep catalog alongside index.html. Static prototype, not a production-secure backend. Existing server configuration not inspected; Dockerfile is an optional standalone test deployment, not a replacement for existing backend.
