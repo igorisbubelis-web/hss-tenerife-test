@@ -1,0 +1,36 @@
+=== payment_report_test.py
+PASS 7 payment register assertions
+exit=0
+=== payment_test.py
+PASS 16 assertions
+exit=0
+=== finance_test.py
+PASS 8 finance assertions
+exit=0
+=== unit.py
+PASS deposit receipt, partial refund, retention, over-refund, over-receipt, negative
+PASS allocation, cent split, overdue, overlap
+exit=0
+=== audit_test.py
+PASS audit balances, rejected operation unchanged, legacy balance, CSV formula protection, quoting, numeric export
+exit=0
+=== depreciation_test.py
+PASS depreciation: 8 cases
+exit=0
+=== qr_test.py
+PASS 16 QR image decode cases and 3 invalid ID cases
+exit=0
+=== browser7.py
+chromium BLOCKED/FAIL Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/hss8/HSS-V0.7.0-alpha7/index.html
+Call log:
+  - navigating to "file:///tmp/hss8/HSS-V0.7.0-alpha7/index.html", waiting until "load"
+
+webkit BLOCKED/FAIL BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/webkit-2227/pw_run.sh
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team 
+exit=0

@@ -1,0 +1,20 @@
+PASS 16 assertions
+PASS 8 finance assertions
+PASS deposit receipt, partial refund, retention, over-refund, over-receipt, negative
+PASS allocation, cent split, overdue, overlap
+PASS audit balances, rejected operation unchanged, legacy balance, CSV formula protection, quoting, numeric export
+PASS depreciation: 8 cases
+PASS 16 QR image decode cases and 3 invalid ID cases
+JS syntax PASS
+chromium BLOCKED/FAIL Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/HSS-V0.7.0-alpha6/index.html
+Call log:
+  - navigating to "file:///tmp/HSS-V0.7.0-alpha6/index.html", waiting until "load"
+
+webkit BLOCKED/FAIL BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/webkit-2227/pw_run.sh
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team 

@@ -1,0 +1,30 @@
+PASS audit balances, rejected operation unchanged, legacy balance, CSV formula protection, quoting, numeric export
+20 deposit action assertions PASS
+PASS depreciation: 8 cases
+PASS 6 draft orchestration assertions (mock DOM)
+60 dynamic translation assertions PASS
+PASS 8 finance assertions
+PASS 35 invoice localization assertions
+PASS 8 invoice register assertions
+1045 translation assertions PASS
+PASS 6 monthly cash assertions
+PASS 7 payment register assertions
+PASS 16 assertions
+15 prompt translation assertions PASS
+PASS 16 QR image decode cases and 3 invalid ID cases
+15 rental status assertions PASS
+PASS 6 split tax assertions
+PASS 8 tax assertions
+chromium BLOCKED/FAIL Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/hss24/HSS-V0.7.0-alpha21/index.html
+Call log:
+  - navigating to "file:///tmp/hss24/HSS-V0.7.0-alpha21/index.html", waiting until "load"
+
+webkit BLOCKED/FAIL BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/webkit-2227/pw_run.sh
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team 
+PASS 8 visibility conditions and CSS rule (not browser)

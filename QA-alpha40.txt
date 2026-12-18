@@ -1,0 +1,1 @@
+2026-12-18: alpha39 source SHA verified, manifest verified. 14 handler, 10 rental, 8 payment, 8 invoice and 7 static checks passed (47 total). Chromium navigation blocked by administrator; WebKit executable absent. No screenshots. No live deployment or independent QA. Login 403 underlying cause not verified; localized error only. Commercial release BLOCK.

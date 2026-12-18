@@ -1,0 +1,1 @@
+Browser acceptance not completed; translation and business-data authorization pending.

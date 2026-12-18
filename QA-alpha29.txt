@@ -1,0 +1,54 @@
+=== audit_test.py
+PASS audit balances, rejected operation unchanged, legacy balance, CSV formula protection, quoting, numeric export
+=== compact_test.py
+PASS 8 visibility conditions and CSS rule (not browser)
+=== deposit_locale_test.py
+20 deposit action assertions PASS
+=== depreciation_test.py
+PASS depreciation: 8 cases
+=== draft_test.py
+PASS 6 draft orchestration assertions (mock DOM)
+=== dynamic_locale_test.py
+60 dynamic translation assertions PASS
+=== finance_test.py
+PASS 8 finance assertions
+=== invoice_locale_test.py
+PASS 35 invoice localization assertions
+=== invoice_register_test.py
+PASS 8 invoice register assertions
+=== locale_test.py
+1060 translation assertions PASS
+=== monthly_test.py
+PASS 6 monthly cash assertions
+=== navigation_test.py
+PASS navigation structure, unique controls, state bindings, focus, touch targets, JS syntax (static)
+=== payment_report_test.py
+PASS 7 payment register assertions
+=== payment_test.py
+PASS 16 assertions
+=== prompt_locale_test.py
+15 prompt translation assertions PASS
+=== qr_test.py
+PASS 16 QR image decode cases and 3 invalid ID cases
+=== rental_locale_test.py
+15 rental status assertions PASS
+=== tax_region_test.py
+PASS 9 region assertions
+=== tax_split_test.py
+PASS 6 split tax assertions
+=== tax_test.py
+PASS 8 tax assertions
+PASS direct navigation mock DOM, five languages, active state, booking and no same-category reset
+BLOCKED/FAIL chromium Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://hss-test.invalid/index.html
+Call log:
+  - navigating to "https://hss-test.invalid/index.html", waiting until "load"
+
+BLOCKED/FAIL webkit BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/webkit-2227/pw_run.sh
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝

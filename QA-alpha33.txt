@@ -1,0 +1,1 @@
+23 non-browser *_test.py scripts PASS; unit.py PASS; 37 WebP byte-identical to Dot archive and decoded. Chromium navigation blocked by administrator; WebKit not installed. No new screenshots or independent Dot QA. Commercial release BLOCKED.

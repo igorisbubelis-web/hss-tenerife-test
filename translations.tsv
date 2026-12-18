@@ -1,0 +1,209 @@
+Valandinis darbas	Hourly work	Trabajo por horas	Почасовая работа	Praca godzinowa
+Baldų surinkimas	Furniture assembly	Montaje de muebles	Сборка мебели	Montaż mebli
+TV kabinimas	TV mounting	Montaje de TV	Монтаж телевизора	Montaż telewizora
+Paveikslų ir veidrodžių kabinimas	Picture and mirror hanging	Colocación de cuadros y espejos	Навешивание картин и зеркал	Wieszanie obrazów i luster
+Spynos remontas / keitimas	Lock repair / replacement	Reparación / cambio de cerradura	Ремонт / замена замка	Naprawa / wymiana zamka
+Smulkūs santechnikos darbai	Minor plumbing	Fontanería menor	Мелкие сантехнические работы	Drobne prace hydrauliczne
+Buitinės technikos pajungimas prie esamų jungčių	Appliance connection to existing outlets	Conexión de electrodomésticos a tomas existentes	Подключение техники к существующим коммуникациям	Podłączenie AGD do istniejących przyłączy
+Karnizų montavimas	Curtain rail installation	Instalación de barras de cortina	Монтаж карнизов	Montaż karniszy
+Lentynų montavimas	Shelf installation	Instalación de estantes	Монтаж полок	Montaż półek
+Silikono siūlės	Silicone sealing	Sellado con silicona	Герметизация силиконом	Uszczelnianie silikonem
+Durų ir langų reguliavimas	Door and window adjustment	Ajuste de puertas y ventanas	Регулировка дверей и окон	Regulacja drzwi i okien
+Dažymas	Painting	Pintura	Покраска	Malowanie
+Baldų remontas	Furniture repair	Reparación de muebles	Ремонт мебели	Naprawa mebli
+Būsto apžiūra	Property inspection	Inspección de vivienda	Осмотр жилья	Przegląd mieszkania
+Raktų saugojimas / mėn.	Key holding / month	Custodia de llaves / mes	Хранение ключей / мес.	Przechowywanie kluczy / mies.
+Meistrų priežiūra / val.	Contractor supervision / hour	Supervisión de técnicos / hora	Контроль мастеров / час	Nadzór wykonawców / godz.
+Skubus atvykimas	Emergency visit	Visita urgente	Срочный выезд	Pilna wizyta
+Ataskaita su nuotraukomis	Photo report	Informe fotográfico	Фотоотчёт	Raport ze zdjęciami
+Inventorius	Inventory	Inventario	Инвентарь	Inwentarz
+Nuomos istorija	Rental history	Historial de alquiler	История аренды	Historia wynajmu
+Finansai	Finance	Finanzas	Финансы	Finanse
+Klientai	Customers	Clientes	Клиенты	Klienci
+Sąskaitos	Invoices	Facturas	Счета	Faktury
+Nustatymai	Settings	Configuración	Настройки	Ustawienia
+Pajamos	Income	Ingresos	Доходы	Przychody
+Išlaidos	Expenses	Gastos	Расходы	Wydatki
+Bendros išlaidos	Total expenses	Gastos totales	Общие расходы	Łączne wydatki
+Rezultatas	Result	Resultado	Результат	Wynik
+Skolos	Outstanding debts	Deudas pendientes	Задолженность	Zadłużenie
+Užstatas	Deposit	Fianza	Залог	Kaucja
+Grąžinamas užstatas	Refundable deposit	Fianza reembolsable	Возвратный залог	Kaucja zwrotna
+Gauti užstatą	Receive deposit	Recibir fianza	Получить залог	Przyjmij kaucję
+Grąžinti užstatą	Refund deposit	Devolver fianza	Вернуть залог	Zwróć kaucję
+Išskaityti	Retain	Retener	Удержать	Potrąć
+Užstato operacijų istorija	Deposit transaction history	Historial de fianzas	История операций с залогом	Historia operacji kaucji
+Mokėjimų istorija	Payment history	Historial de pagos	История платежей	Historia płatności
+Mokėjimų registras / Payment register	Payment register	Registro de pagos	Реестр платежей	Rejestr płatności
+Mokėjimo būdas	Payment method	Método de pago	Способ оплаты	Metoda płatności
+Mokėjimo būdas / Payment method	Payment method	Método de pago	Способ оплаты	Metoda płatności
+Registruoti dalinį mokėjimą	Record partial payment	Registrar pago parcial	Записать частичную оплату	Zarejestruj płatność częściową
+Registruoti dokumentą	Record document	Registrar documento	Записать документ	Zarejestruj dokument
+Dokumento data	Document date	Fecha del documento	Дата документа	Data dokumentu
+Dokumento numeris	Document number	Número de documento	Номер документа	Numer dokumentu
+Pardavimas	Sale	Venta	Продажа	Sprzedaż
+Bazė be IGIC (€)	Base excluding IGIC (€)	Base sin IGIC (€)	База без IGIC (€)	Podstawa bez IGIC (€)
+IGIC tarifas (%)	IGIC rate (%)	Tipo IGIC (%)	Ставка IGIC (%)	Stawka IGIC (%)
+IGIC pardavimo	Output IGIC	IGIC repercutido	Начисленный IGIC	IGIC należny
+IGIC atskaitomas	Deductible IGIC	IGIC deducible	Вычитаемый IGIC	IGIC do odliczenia
+IGIC skirtumas	IGIC balance	Saldo IGIC	Сальдо IGIC	Saldo IGIC
+IRPF preliminari bazė	Estimated IRPF base	Base estimada IRPF	Предварительная база IRPF	Szacunkowa podstawa IRPF
+IGIC atskaitoma dalis (%)	Deductible IGIC share (%)	Porcentaje deducible de IGIC (%)	Вычитаемая доля IGIC (%)	Odliczalna część IGIC (%)
+IGIC / IRPF · registras (projektas)	IGIC / IRPF · draft register	IGIC / IRPF · registro provisional	IGIC / IRPF · черновой реестр	IGIC / IRPF · rejestr roboczy
+Rankinis dokumentų registras. Tarifą ir atskaitomą dalį patvirtina gestor. IRPF bazė preliminari, ne deklaracija; užstatai ir pro forma automatiškai neperkeliami.	Manual document register. Confirm rates and deductions with your tax adviser. IRPF base is preliminary, not a return; deposits and pro forma invoices are not imported automatically.	Registro manual. El gestor confirma tipos y deducciones. La base IRPF es provisional, no una declaración; fianzas y proformas no se importan automáticamente.	Ручной реестр. Ставки и вычеты подтверждает консультант. База IRPF предварительная, не декларация; залоги и проформы не переносятся автоматически.	Rejestr ręczny. Stawki i odliczenia potwierdza doradca. Podstawa IRPF jest wstępna, nie jest deklaracją; kaucje i proformy nie są importowane automatycznie.
+Kiekis	Quantity	Cantidad	Количество	Ilość
+Kiekis (vnt.)	Quantity (pcs)	Cantidad (uds.)	Количество (шт.)	Ilość (szt.)
+Trukmė (val.)	Duration (h)	Duración (h)	Длительность (ч)	Czas (godz.)
+Kiekis / trukmė	Quantity / duration	Cantidad / duración	Количество / длительность	Ilość / czas
+vnt.	pcs	uds.	шт.	szt.
+val.	h	h	ч	godz.
+mėn.	month	mes	мес.	mies.
+Darbas	Work	Trabajo	Работа	Praca
+Darbai iš viso	Total labour	Total mano de obra	Всего работы	Razem robocizna
+Medžiagos	Materials	Materiales	Материалы	Materiały
+Medžiagos (€)	Materials (€)	Materiales (€)	Материалы (€)	Materiały (€)
+Transportas	Transport	Transporte	Транспорт	Transport
+Iš viso	Total	Total	Итого	Razem
+Dalinė suma	Subtotal	Subtotal	Промежуточный итог	Suma częściowa
+Kaina	Price	Precio	Цена	Cena
+Galutinė kaina	Final price	Precio final	Итоговая цена	Cena końcowa
+Pasirinkti	Select	Seleccionar	Выбрать	Wybierz
+Pradžia	Start	Inicio	Начало	Początek
+Pabaiga	End	Fin	Конец	Koniec
+Pašalinti darbą	Remove job	Eliminar trabajo	Удалить работу	Usuń pracę
++ Pridėti darbą	+ Add job	+ Añadir trabajo	+ Добавить работу	+ Dodaj pracę
+Išsaugoti	Save	Guardar	Сохранить	Zapisz
+Registruoti	Record	Registrar	Записать	Zarejestruj
+Registruoti išlaidas	Record expense	Registrar gasto	Записать расход	Zarejestruj wydatek
+Registruoti nuomą	Record rental	Registrar alquiler	Записать аренду	Zarejestruj wynajem
+Naujas inventorius	New inventory item	Nuevo artículo	Новый инвентарь	Nowy sprzęt
+Rezervuoti	Reserve	Reservar	Забронировать	Zarezerwuj
+Perduota	Handed over	Entregado	Передано	Wydano
+Grąžinta	Returned	Devuelto	Возвращено	Zwrócono
+QR etiketė	QR label	Etiqueta QR	QR-этикетка	Etykieta QR
+SVG etiketė	SVG label	Etiqueta SVG	Этикетка SVG	Etykieta SVG
+Mėnuo	Month	Mes	Месяц	Miesiąc
+Visi laikotarpiai	All periods	Todos los períodos	Все периоды	Wszystkie okresy
+Laikotarpio CSV	Period CSV	CSV del período	CSV за период	CSV okresu
+Laikotarpio pinigų srautai / Cash flow	Period cash flow	Flujo de caja del período	Денежный поток за период	Przepływy pieniężne okresu
+Pro forma registras / Invoice register	Pro forma register	Registro de proformas	Реестр проформ	Rejestr proform
+Išankstinė sąskaita / Pro forma	Pro forma invoice	Factura proforma	Счёт-проформа	Faktura proforma
+Išankstinė sąskaita	Pro forma invoice	Factura proforma	Счёт-проформа	Faktura proforma
+Mokėtina suma	Amount due	Importe pendiente	Сумма к оплате	Kwota do zapłaty
+Mokėjimai CSV	Payments CSV	Pagos CSV	Платежи CSV	Płatności CSV
+Suma	Amount	Importe	Сумма	Kwota
+Laikas	Time	Hora	Время	Czas
+Sąlygos	Terms	Condiciones	Условия	Warunki
+Kainininkai	Price lists	Tarifas	Прайс-листы	Cenniki
+Kainininkas / Price list	Price list	Tarifas	Прайс-лист	Cennik
+Kainodaros nustatymai / Pricing settings	Pricing settings	Configuración de precios	Настройки цен	Ustawienia cen
+Išsaugoti kainas	Save prices	Guardar precios	Сохранить цены	Zapisz ceny
+Trumpa užsakymo suvestinė	Order summary	Resumen del pedido	Сводка заказа	Podsumowanie zamówienia
+Užsakymo suvestinė	Order summary	Resumen del pedido	Сводка заказа	Podsumowanie zamówienia
+Pasirinkite paslaugas ir užpildykite datas.	Select services and enter dates.	Seleccione servicios e introduzca fechas.	Выберите услуги и укажите даты.	Wybierz usługi i wpisz daty.
+Užsakymų nėra.	No orders.	No hay pedidos.	Нет заказов.	Brak zamówień.
+Patvirtintų užsakymų nėra.	No confirmed orders.	No hay pedidos confirmados.	Нет подтверждённых заказов.	Brak potwierdzonych zamówień.
+Išlaidų paskirtis	Expense description	Concepto del gasto	Назначение расхода	Opis wydatku
+Klientas / užsakymo numeris	Customer / order number	Cliente / número de pedido	Клиент / номер заказа	Klient / numer zamówienia
+Modelis / serijos numeris	Model / serial number	Modelo / número de serie	Модель / серийный номер	Model / numer seryjny
+Nuomos suma	Rental amount	Importe del alquiler	Сумма аренды	Kwota wynajmu
+Įsigijimo kaina €	Purchase price €	Precio de compra €	Цена покупки €	Cena zakupu €
+Suma €	Amount €	Importe €	Сумма €	Kwota €
+Nusidėvėjimas	Depreciation	Amortización	Амортизация	Amortyzacja
+Likutinė vertė	Residual value	Valor residual	Остаточная стоимость	Wartość rezydualna
+Atsipirkimas	Payback	Recuperación de inversión	Окупаемость	Zwrot inwestycji
+Vietinė demonstracija – be autentifikacijos. Tik fiktyvūs duomenys.	Local demo without authentication. Fictional data only.	Demostración local sin autenticación. Solo datos ficticios.	Локальная демонстрация без авторизации. Только вымышленные данные.	Demo lokalne bez uwierzytelniania. Tylko fikcyjne dane.
+Adresas / Address	Address	Dirección	Адрес	Adres
+Laikas / Time	Time	Hora	Время	Czas
+Darbo laiko tarifas	Hourly tariff	Tarifa horaria	Почасовой тариф	Stawka godzinowa
+Medžiagų logistika	Materials logistics	Logística de materiales	Логистика материалов	Logistyka materiałów
+Medžiagų užpirkimas ir pristatymas	Materials purchase and delivery	Compra y entrega de materiales	Закупка и доставка материалов	Zakup i dostawa materiałów
+Užpirkimas / val.	Purchasing / h	Compra / h	Закупка / ч	Zakupy / godz.
+Užpirkimo valandos	Purchasing hours	Horas de compra	Часы закупки	Godziny zakupów
+Pristatymas iki 150 kg	Delivery up to 150 kg	Entrega hasta 150 kg	Доставка до 150 кг	Dostawa do 150 kg
+Užnešimas iki 30 kg	Carrying up to 30 kg	Subida hasta 30 kg	Подъём до 30 кг	Wnoszenie do 30 kg
+Pristatymas virš 150 kg arba užnešimas virš 30 kg	Delivery over 150 kg or carrying over 30 kg	Entrega superior a 150 kg o subida superior a 30 kg	Доставка свыше 150 кг или подъём свыше 30 кг	Dostawa ponad 150 kg lub wnoszenie ponad 30 kg
+Individualiai	Individual quote	Presupuesto individual	Индивидуальная цена	Wycena indywidualna
+Pažymėkite norimas paslaugas kainininke.	Select the required services in the price list.	Seleccione los servicios deseados en la tarifa.	Выберите нужные услуги в прайс-листе.	Wybierz potrzebne usługi w cenniku.
+Pažymėkite norimas NT priežiūros paslaugas kainininke.	Select property care services in the price list.	Seleccione los servicios de cuidado de vivienda en la tarifa.	Выберите услуги ухода за жильём в прайс-листе.	Wybierz usługi opieki nad nieruchomością w cenniku.
+Individuali nuomos užklausa / Custom request	Custom rental request	Solicitud de alquiler personalizada	Индивидуальный запрос аренды	Indywidualne zapytanie o wynajem
+Individualios užklausos / pristatymo data	Custom request / delivery date	Fecha de solicitud / entrega	Дата запроса / доставки	Data zapytania / dostawy
+Nuomos sąlygos / Rental terms (projektas)	Rental terms (draft)	Condiciones de alquiler (borrador)	Условия аренды (проект)	Warunki wynajmu (projekt)
+Susipažinau su sąlygomis ir užstatu	I accept the terms and deposit	Acepto las condiciones y la fianza	Я принимаю условия и залог	Akceptuję warunki i kaucję
+Valandos	Hours	Horas	Часы	Godziny
+Grynaisiais / Cash	Cash	Efectivo	Наличные	Gotówka
+Kortele vietoje / Card on site	Card on site	Tarjeta en el lugar	Картой на месте	Kartą na miejscu
+Bankiniu pavedimu / Bank transfer	Bank transfer	Transferencia bancaria	Банковский перевод	Przelew bankowy
+Kita / Other	Other	Otro	Другое	Inne
+Pristatymas	Delivery	Entrega	Доставка	Dostawa
+Pajungimas	Setup	Instalación	Подключение	Podłączenie
+Pristatymas ir pajungimas	Delivery and setup	Entrega e instalación	Доставка и подключение	Dostawa i podłączenie
+Atsiėmimas	Pickup	Recogida	Самовывоз	Odbiór
+Vėdinimas	Ventilation	Ventilación	Проветривание	Wietrzenie
+Paruošimas atvykimui	Arrival preparation	Preparación de llegada	Подготовка к приезду	Przygotowanie na przyjazd
+Paslauga / Service	Service	Servicio	Услуга	Usługa
+Galutinė kaina / Final price	Final price	Precio final	Итоговая цена	Cena końcowa
+Nauja / New	New	Nuevo	Новый	Nowe
+Pasiūlyta / Quoted	Quoted	Presupuestado	Предложено	Wycenione
+Patvirtinta / Confirmed	Confirmed	Confirmado	Подтверждено	Potwierdzone
+Vykdoma / In progress	In progress	En curso	В процессе	W realizacji
+Baigta / Completed	Completed	Finalizado	Завершено	Zakończone
+Apmokėta / Paid	Paid	Pagado	Оплачено	Opłacone
+Atmesta / Rejected	Rejected	Rechazado	Отклонено	Odrzucone
+Derinama	To be agreed	Por acordar	По согласованию	Do uzgodnienia
+Mokėtina su užstatu	Total including deposit	Total con fianza	Итого с залогом	Razem z kaucją
+Nuomos suvestinė	Rental summary	Resumen del alquiler	Сводка аренды	Podsumowanie wynajmu
+Būsto priežiūros suvestinė	Property care summary	Resumen del cuidado de vivienda	Сводка ухода за жильём	Podsumowanie opieki nad nieruchomością
+Patikrinkite datas ir paslaugas	Check dates and services	Revise las fechas y los servicios	Проверьте даты и услуги	Sprawdź daty i usługi
+Pažymėkite bent vieną paslaugą	Select at least one service	Seleccione al menos un servicio	Выберите хотя бы одну услугу	Wybierz co najmniej jedną usługę
+Max 3 photos, 500 KB each	Max 3 photos, 500 KB each	Máximo 3 fotos de 500 KB cada una	Не более 3 фото по 500 КБ	Maks. 3 zdjęcia po 500 KB
+IRPF atskaitoma dalis (%)	Deductible IRPF share (%)	Porcentaje deducible de IRPF (%)	Вычитаемая доля IRPF (%)	Odliczalna część IRPF (%)
+Saugykla pilna	Storage is full	Almacenamiento lleno	Хранилище заполнено	Pamięć jest pełna
+Pirmiausia registruokite mokėjimą	Record a payment first	Registre primero un pago	Сначала зарегистрируйте платёж	Najpierw zarejestruj płatność
+Patikrinkite pasiūlymą	Check the quote	Revise el presupuesto	Проверьте предложение	Sprawdź ofertę
+Neteisingi kainodaros duomenys	Invalid pricing data	Datos de precios no válidos	Неверные данные цен	Nieprawidłowe dane cenowe
+Nepavyko išsaugoti	Could not save	No se pudo guardar	Не удалось сохранить	Nie udało się zapisać
+Leiskite atverti naują langą	Allow pop-up windows	Permita abrir ventanas emergentes	Разрешите всплывающие окна	Zezwól na wyskakujące okna
+1–600 mėn.	1–600 months	1–600 meses	1–600 месяцев	1–600 miesięcy
+Datos netinkamos arba inventorius užimtas	Invalid dates or equipment unavailable	Fechas no válidas o equipo no disponible	Неверные даты или оборудование занято	Nieprawidłowe daty lub sprzęt niedostępny
+Dokumentas jau registruotas	Document already registered	Documento ya registrado	Документ уже зарегистрирован	Dokument już zarejestrowany
+Netinkama data, dokumentas arba tipas	Invalid date, document or type	Fecha, documento o tipo no válido	Неверная дата, документ или тип	Nieprawidłowa data, dokument lub typ
+Netinkama suma arba procentas	Invalid amount or percentage	Importe o porcentaje no válido	Неверная сумма или процент	Nieprawidłowa kwota lub procent
+Nepakanka laikomo užstato	Insufficient deposit held	Depósito retenido insuficiente	Недостаточно удерживаемого залога	Niewystarczająca kaucja
+Netinkama suma	Invalid amount	Importe no válido	Неверная сумма	Nieprawidłowa kwota
+Netinkama operacija	Invalid operation	Operación no válida	Недопустимая операция	Nieprawidłowa operacja
+Suma viršija skolą arba lygi nuliui	Amount exceeds debt or is zero	El importe supera la deuda o es cero	Сумма превышает долг или равна нулю	Kwota przekracza dług lub wynosi zero
+Užsakymas nepatvirtintas	Order not confirmed	Pedido no confirmado	Заказ не подтверждён	Zamówienie niepotwierdzone
+Viršytas užstatas	Deposit exceeded	Depósito excedido	Превышен залог	Przekroczono kaucję
+TESTAS – ne mokestinė sąskaita	TEST – not a tax invoice	PRUEBA – no es factura fiscal	ТЕСТ – не налоговый счёт	TEST – nie jest fakturą podatkową
+Pardavėjas	Seller	Vendedor	Продавец	Sprzedawca
+Nenustatyta	Not set	Sin configurar	Не задано	Nie ustawiono
+Kaina su IGIC, kai taikomas. Užstatas atskirai.	Price includes IGIC where applicable. Deposit separate.	Precio con IGIC cuando proceda. Fianza aparte.	Цена включает IGIC, если применимо. Залог отдельно.	Cena zawiera IGIC, jeśli dotyczy. Kaucja osobno.
+Gavėjas	Beneficiary	Beneficiario	Получатель	Odbiorca
+Nenustatyta – pavedimo neatlikti	Not set – do not transfer	Sin configurar – no transferir	Не задано – не переводить	Nie ustawiono – nie przelewać
+Mokėjimo paskirtis	Payment reference	Concepto del pago	Назначение платежа	Tytuł przelewu
+Spausdinti / išsaugoti PDF	Print / save PDF	Imprimir / guardar PDF	Печать / сохранить PDF	Drukuj / zapisz PDF
+Paslauga	Service	Servicio	Услуга	Usługa
+Klientas	Customer	Cliente	Клиент	Klient
+Data	Date	Fecha	Дата	Data
+Nr.	No.	N.º	№	Nr.
+Gauta suma (€)	Amount received (€)	Importe recibido (€)	Полученная сумма (€)	Otrzymana kwota (€)
+Suma EUR	Amount in EUR	Importe en EUR	Сумма в EUR	Kwota w EUR
+Naudingo tarnavimo laikas mėnesiais	Useful life in months	Vida útil en meses	Срок полезного использования в месяцах	Okres użytkowania w miesiącach
+Mokėjimas: {0} · Gauta {1} · Liko {2}	Payment: {0} · Received {1} · Remaining {2}	Pago: {0} · Recibido {1} · Pendiente {2}	Оплата: {0} · Получено {1} · Остаток {2}	Płatność: {0} · Otrzymano {1} · Pozostało {2}
+Operacijos: {0} · Gauta {1}	Transactions: {0} · Received {1}	Operaciones: {0} · Recibido {1}	Операции: {0} · Получено {1}	Operacje: {0} · Otrzymano {1}
+Registras ({0})	Register ({0})	Registro ({0})	Реестр ({0})	Rejestr ({0})
+likutis {0}	balance {0}	saldo {0}	остаток {0}	saldo {0}
+Nepasirinktas	Not selected	No seleccionado	Не выбрано	Nie wybrano
+Gautos užsakymų pajamos {0} · užstatai neįtraukti. Nuomos istorijos sumos nedubliuojamos.	Order receipts {0} · deposits excluded. Rental history amounts are not duplicated.	Cobros de pedidos {0} · sin fianzas. No se duplican los importes del historial de alquiler.	Поступления по заказам {0} · без залогов. Суммы истории аренды не дублируются.	Wpływy z zamówień {0} · bez kaucji. Kwoty historii najmu nie są dublowane.
+Laikomi užstatai {0} · išskaitymai {1} (atskirai, dar neįtraukti į pajamas)	Deposits held {0} · retained {1} (separate, not yet included in income)	Fianzas en custodia {0} · retenciones {1} (por separado, aún no incluidas en ingresos)	Залоги на хранении {0} · удержания {1} (отдельно, пока не включены в доходы)	Przechowywane kaucje {0} · potrącenia {1} (osobno, jeszcze poza przychodami)
+Laikomas užstatas {0} · grąžinta {1} · išskaityta {2}	Deposit held {0} · refunded {1} · retained {2}	Fianza en custodia {0} · devuelta {1} · retenida {2}	Залог на хранении {0} · возвращено {1} · удержано {2}	Kaucja w depozycie {0} · zwrócono {1} · potrącono {2}
+Valdymo nusidėvėjimas (ne mokestinis): {0} · likutinė vertė {1} · {2} mėn.	Management depreciation (not tax): {0} · book value {1} · {2} months	Amortización de gestión (no fiscal): {0} · valor contable {1} · {2} meses	Управленческая амортизация (не налоговая): {0} · остаточная стоимость {1} · {2} мес.	Amortyzacja zarządcza (nie podatkowa): {0} · wartość księgowa {1} · {2} mies.
+Pajamos {0} · išlaidos {1} · rezultatas {2}	Income {0} · expenses {1} · result {2}	Ingresos {0} · gastos {1} · resultado {2}	Доходы {0} · расходы {1} · результат {2}	Przychody {0} · wydatki {1} · wynik {2}
+užstatas {0}	deposit {0}	fianza {0}	залог {0}	kaucja {0}
+Rezervuota	Reserved	Reservado	Забронировано	Zarezerwowane
+Inventorius {0} vnt.	Inventory {0} units	Inventario {0} uds.	Инвентарь {0} шт.	Wyposażenie {0} szt.
+Užstatas {0}	Deposit {0}	Fianza {0}	Залог {0}	Kaucja {0}
+Užstatas gautas	Deposit received	Fianza recibida	Залог получен	Kaucja otrzymana
+Užstatas grąžintas	Deposit refunded	Fianza devuelta	Залог возвращён	Kaucja zwrócona
+Užstatas išskaitytas	Deposit retained	Fianza retenida	Залог удержан	Kaucja potrącona

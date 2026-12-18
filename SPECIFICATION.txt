@@ -1,0 +1,78 @@
+HSS Tenerife V0.6.17 – patvirtinta apimtis ir testavimo ribos
+Klientų katalogai: 17 remonto pozicijų, 8 nuomos pozicijos ir individuali užklausa, 10 NT priežiūros pozicijų ir individuali užklausa, BASIC/STANDARD/PREMIUM. Patvirtintos ankstesniuose pokalbiuose rodomos realistiškos nuotraukos; 4/3/2 kortelės pagal ekraną; kelios pozicijos; trumpos suvestinės; LT EN ES RU PL; IGIC įskaičiuotas. Nuotraukų failai dar negauti ir neintegruoti. NT kainos demonstracinės. Nuoma 1/7/14/30 d.: AC 12/60/100/180, DH 10/50/80/150, HT/BC/ST 8/40/70/120, BS 12/60/100/180, CT 1/5/10/18 su įranga, atskirai x2, SC 1/5/10/18. Užstatai 100/100/50/50/50/100/50/50 (SC ir CT kartu preliminarūs). Pristatymas 15, pajungimas 20, kompleksas 35. Be elektros instaliacijos darbų.
+Meistras: trumpi užsakymai, detalės išskleidžiamos, patvirtinti/atmesti/pasiūlyti, kalendorius. Inventoriaus individualūs ID, įsigijimo kaina, istorija, rezervacijos, tiesioginės išlaidos, ROI, atsiperkamumas. Finansai: pajamos, išlaidos, užstatai atskirai, mokėjimai, sąskaitos, skolos, tiekėjai, garantijos, nusidėvėjimas, nurašymas, IGIC/IRPF/RETA, periodinės ataskaitos, CSV/Excel/PDF, auditas, atsarginės kopijos. QR etiketės, perdavimo/grąžinimo būklė, automatinis inventoriaus priskyrimas užsakymui, autentifikacija, DB, pranešimai, AI-GESTOR integracija – tolesni darbai. Šiame HTML įgyvendintas vietinis registras, rankinė nuomos istorija, persidengimo kontrolė, išlaidų registras, užsakymų pajamos, pro forma, CSV išlaidų ir JSON eksportas. Inventoriaus pajamos skaičiuojamos pagal grąžintas rankines nuomas, bendros pajamos pagal apmokėtus užsakymus; registrai automatiškai nesusieti. Nenaudoti realių klientų duomenų. Node sintaksės patikra PASS, naršyklės testai neatlikti. Railway ir COREVILO nepakeisti.
+
+Alpha2: individual rental deposit receipt/refund/retention, balance and finance summary. Local demo only; no audit trail or automatic payment reconciliation.
+
+Alpha2.1: fiksuotos remonto paslaugos skaičiuojamos vienetais, valandinis darbas valandomis. Kainos nepakeistos.
+
+Alpha3: vietinė užstatų operacijų istorija (laikas, tipas, suma, likutis); ankstesni likučiai be istorijos nekeičiami. CSV tekstinių laukų formulės neutralizuojamos. Tai nėra nuo klastojimo apsaugotas auditas. Naršyklės prieiga blokuojama ir per sintetinį HTTPS adresą. Dot QA neatliktas. Kainos ir vienetai nepakeisti.
+Alpha4: inventoriaus tiesinis valdymo nusidėvėjimas centų tikslumu, numatytas 60 mėn. terminas (nepatvirtinta prielaida, keičiamas 1–600 mėn.), nulinė likutinė vertė, mėnesių skirtumas nuo įsigijimo mėnesio. Ne mokestinė apskaita. Rankinės nuomos įvesties papildomas validavimas. QR ir nuotraukos dar neįgyvendinti.
+Alpha5: offline QR labels in inventory cards, SVG download, QR payload is inventory ID only (no customer data). Bundled MIT QR encoder. 16 actual SVG decode cases and 3 invalid ID cases passed. No scanner workflow or physical print validation. Browser navigation blocked by administrator; Dot QA pending. Prices and units unchanged.
+
+Alpha6: cent-based order income, expense, net and unpaid confirmed order debt summary; deposits excluded, no partial payments or statutory accounting. Browser blocked by administrator. Dot QA pending. Prices unchanged.
+
+Alpha7: partial payments with dated local history, outstanding balance and cash income; completion no longer implies receipt. Legacy paidAt preserved. Quantity/duration heading corrected. No tax or tamper-proof audit.
+
+Alpha8: consolidated payment register in Finance, CSV export, legacy paidAt included, deposits excluded. No statutory tax accounting.
+Alpha9: responsive service and property-care cards (4/3/2 columns), existing prices and selection handlers retained. Icons are temporary placeholders, not photographs. Monthly cash-flow summary and CSV based on payment and expense dates; excludes deposits, not statutory profit. Existing catalogue counts differ from target (12 fixed services, 6 hourly tariff slots, 8 rental items, 11 care entries). No new prices invented.
+
+Alpha10: pro forma register with issue-month filter, gross/received/balance totals and CSV. Payments cumulative, deposits excluded. Not statutory invoices or IGIC/IRPF register.
+
+Alpha11: wider responsive catalog and styled icon placeholders (not photos). Manual draft IGIC/IRPF document ledger with user-entered rates, shared deductible percentage (simplification, not statutory), month filter, CSV and backup. No automatic tax classification, correction workflow or statutory filing.
+
+Alpha12: local offline translation dictionary (156 rows, five languages), dynamic DOM localization, localized catalog units and selected status/KPI labels. Coverage incomplete; browser blocked; language switch still re-renders forms.
+
+Alpha13: client language switch snapshots form values, dynamic service/rental rows, care selection and file input node; restores after render. Three new localized validation alerts and additional dictionary entries. Mock DOM orchestration only; real browser blocked. Admin draft preservation and full translation coverage remain incomplete.
+
+Alpha14: independent user-entered IGIC and IRPF deduction percentages, legacy rows retain previous shared percentage, CSV exports both. Translation duplicate fixed. Preliminary only; no statutory filing. Browser blocked, Dot pending.
+Alpha15: 17 additional validation translations; alert messages routed through hssTranslate. Full coverage and browser verification remain incomplete.
+Alpha16: pro forma popup localized labels and HTML language; stored service and conditions remain original. 35 mock popup assertions, 945 dictionary assertions, 67 finance assertions, browser blocked.
+Alpha17: three native prompt labels localized in five languages; 15 assertions, full UI coverage still incomplete. Existing pricing untouched. Browser blocked, Dot pending.
+
+Alpha18: six parameterized financial display phrases localized in five languages; no pricing or calculation changes. Full UI coverage and browser verification remain incomplete.
+
+Alpha19: four parameterized inventory, deposit and depreciation display phrases localized; no calculation or price changes. Browser and Dot acceptance pending.
+
+Alpha20: localized rental status display in both history views, inventory count and order deposit summary. Stored status codes and prices unchanged. Browser blocked; Dot pending.
+
+Alpha21: deposit audit action labels and balance localized in five languages; stored action codes, amounts and tariffs unchanged. 20 new assertions; browser acceptance blocked.
+
+Alpha22–23: horizontal finance and work submenus from standalone alpha23. Alpha24: hide repeated finance KPI strip outside Finance, visible keyboard focus and 44px navigation targets. Browser acceptance pending.
+
+Alpha25: manual tax ledger region selector Tenerife/IGIC and Alicante/IVA; legacy rows treated as Tenerife, new rows tagged, regional summary and CSV, IVA 0/4/10/21 validation. Existing gross catalogue prices unchanged. No statutory invoice integration or filing; draft only.
+
+Alpha26–27: approved universal No mañana branding, compact 30/70 landing, three category cards with locally cropped AI-generated illustrative images from approved mockup (not actual equipment photographs), orange action indicators and mobile single-column cards. Existing navigation, catalogue prices and units retained. Full mockup navigation and 37 product photographs not yet implemented. Browser blocked, Dot pending.
+
+Alpha28: moved existing client/admin controls and language selector into responsive navy header, with active mode ARIA state and keyboard focus. No tariff or calculation changes. Static navigation checks and 19 existing test scripts passed. Browser acceptance pending; see QA-alpha28.txt. No new catalogue photos.
+
+Alpha29: direct localized Services/Rentals/Property Care navigation and booking shortcut, active category state, mobile wrapping. Booking defaults to services only when no client category is open. Existing contact/prices standalone navigation and 37 photos remain missing.
+
+Alpha30: merges 37 Dot illustrative WebP assets and card rendering into alpha29, retains alpha29 navigation and pricing logic. Browser blocked in current environment; no full visual acceptance.
+
+Alpha31: responsive CSS for 320–1100px, touch targets, wrapping navigation, tablet grids, scrollable finance tables, safe-area padding. Business JS unchanged. Browser acceptance blocked.
+
+Alpha32: corrected displayed version; rental selection is idempotent and rejects invalid catalog indices. Prices and responsive CSS unchanged. Browser navigation blocked; independent QA pending.
+
+Alpha33: strict rental date validation, invalid and duplicate catalogue index rejection in estimate; tariffs and illustrations unchanged. Browser acceptance pending.
+
+Alpha34: default client category Services, category display order Services/Property Care/Rentals (IDs unchanged), five-language hourly heading. 24 non-browser tests and unit.py passed; browser blocked.
+
+Alpha35: client order list removed from public view; randomized catalogue promotion strip, five-language contact UI and local WhatsApp number setting. Chat is WhatsApp link only, not internal messaging. No server authentication or shared settings. Browser and deployment pending.
+Alpha36: optional notes and preferred date/time, time bands, local order receipt dialog, itemized pro forma snapshot with standard regional gross tax extraction and explicit quote adjustment. Existing legacy invoices unchanged. Free-text translation, shared backend/chat/auth, mixed tax rates and statutory invoice compliance not implemented. Browser acceptance pending. Draft test extraction narrowed to its original isolated functions.
+
+Alpha37: actual payment method selected per transaction, persisted and shown in payment history and CSV; legacy fallback to order method. No shared backend or statutory invoice changes.
+
+Alpha38: experimental Python HTTP/SQLite chat backend, cookie sessions, password gate for admin UI, client conversation isolation, polling every 3 seconds, text only. Existing business data remains browser-local and is NOT server-authorized. No free-text translation, attachments, rate limiting, durable Railway storage or full browser acceptance. Do not deploy commercially. Set HSS_ADMIN_PASSWORD (12+ characters) via environment, never commit it. Dockerfile candidate uses port 8080; Railway start override must be changed only after verified staging.
+
+Alpha39: fixes missing chat script inclusion in actual index.html and non-ASCII login password comparison. Handler-level tests with temporary SQLite validate chat isolation and session revocation without sockets. Browser and network acceptance remain blocked; business data authorization and translation still missing. No tariff or catalogue changes.
+
+Alpha40: all existing admin main/subnavigation uses wrapping responsive button grids at every viewport, active orange. CHAT 401/403 localized inline instead of login alert. Does not fix unverified Railway login rejection; server unchanged. Form selectors and data table scrolling remain; full no-horizontal-scroll acceptance pending. Prices and catalogue unchanged.
+
+Alpha41: separate rental deposit dialog with explicit cash/card/bank/other selection for receipt/refund, mandatory reason for retention, strict cent input, method/reason audit history. Rental price and ordinary payment ledger unchanged. Existing historical entries without method remain unspecified. No PDF receipt or server-side deposit persistence yet. Browser acceptance blocked.
+
+Alpha42: approved user logo cropped to HSS letters, brand header, blue/orange navigation, admin category styling, live five-language order and cash-receipt metrics and upcoming jobs. Existing categories retain prior order and filter. Browser acceptance blocked; no server or tariff changes.
+
+Alpha43: dedicated admin Home tab, live dashboard with three category shortcuts (services, rentals, property care), category shortcuts open filtered orders, Orders tab resets filter to all. Existing client navigation, tariffs and catalogue unchanged. Logo embedded bytes retained from alpha42. Browser acceptance pending; no commercial deployment.
+
+Alpha44: distinguish missing admin configuration (503) from wrong password (403), wait for initial session before chat requests, replace historical exact-source navigation test with current invariant checks. Live 403 cause not verified.

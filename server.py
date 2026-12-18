@@ -42,7 +42,8 @@ class Handler(BaseHTTPRequestHandler):
   with db() as c:
    role,t=self.role(c)
    if self.path=='/api/login':
-    if len(PASSWORD)<12 or not hmac.compare_digest(str(d.get('password','')).encode(),PASSWORD.encode()): return self.reply(403,{'error':'login failed'})
+    if len(PASSWORD)<12: return self.reply(503,{'error':'admin not configured'})
+    if not hmac.compare_digest(str(d.get('password','')).encode(),PASSWORD.encode()): return self.reply(403,{'error':'login failed'})
     c.execute('DELETE FROM sessions WHERE token=?',(t,)); self.reply(200,{'role':'admin'},self.session(c,'admin'))
    elif self.path=='/api/logout':
     c.execute('DELETE FROM sessions WHERE token=?',(t,)); c.commit(); self.reply(200,{'role':'client'},self.session(c,'client'))

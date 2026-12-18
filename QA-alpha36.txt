@@ -1,0 +1,1 @@
+PASS: 23 non-browser regression scripts (draft harness scope corrected), unit.py, acceptance36.py (9 arithmetic + 3 static checks). Browser unavailable; no deployment.

@@ -1,0 +1,24 @@
+Alpha32: 22 test scripts PASS (21 existing + rental_idempotence_test.py).
+audit_test.py.log: PASS audit balances, rejected operation unchanged, legacy balance, CSV formula protection, quoting, numeric export
+compact_test.py.log: PASS 8 visibility conditions and CSS rule (not browser)
+deposit_locale_test.py.log: 20 deposit action assertions PASS
+depreciation_test.py.log: PASS depreciation: 8 cases
+direct_nav_test.py.log: PASS direct navigation mock DOM, five languages, active state, booking and no same-category reset
+draft_test.py.log: PASS 6 draft orchestration assertions (mock DOM)
+dynamic_locale_test.py.log: 60 dynamic translation assertions PASS
+finance_test.py.log: PASS 8 finance assertions
+invoice_locale_test.py.log: PASS 35 invoice localization assertions
+invoice_register_test.py.log: PASS 8 invoice register assertions
+locale_test.py.log: 1060 translation assertions PASS
+monthly_test.py.log: PASS 6 monthly cash assertions
+navigation_test.py.log: PASS navigation structure, unique controls, state bindings, focus, touch targets, JS syntax (static)
+payment_report_test.py.log: PASS 7 payment register assertions
+payment_test.py.log: PASS 16 assertions
+prompt_locale_test.py.log: 15 prompt translation assertions PASS
+qr_test.py.log: PASS 16 QR image decode cases and 3 invalid ID cases
+rental_locale_test.py.log: 15 rental status assertions PASS
+tax_region_test.py.log: PASS 9 region assertions
+tax_split_test.py.log: PASS 6 split tax assertions
+tax_test.py.log: PASS 8 tax assertions
+PASS rental selection idempotence and invalid IDs
+Chromium file navigation ERR_BLOCKED_BY_ADMINISTRATOR; WebKit unavailable. No screenshots.

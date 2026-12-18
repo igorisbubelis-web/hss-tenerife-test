@@ -1,0 +1,1 @@
+12 deposit assertions, 8 finance, 8 payment method, 20 deposit localization assertions PASS; audit regression PASS. JS syntax PASS. Chromium blocked for HTTPS and file navigation; WebKit missing. Dot not tested. No deployment.

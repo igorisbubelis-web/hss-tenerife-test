@@ -1,3 +1,2 @@
-# HSS alpha39 — test only
-Upload all extracted files to repository root (main). Do not upload the ZIP itself.
-Railway existing HSS test service: set Start Command to `python server.py`, target port 8080, healthcheck `/`. Existing static HTTP server command must be replaced. Set HSS_ADMIN_PASSWORD in Railway Variables to a private password of at least 12 characters; do not commit it. Use synthetic data only. SQLite is ephemeral without a volume. No paid resources required by this package. Business-data authorization and browser acceptance incomplete.
+# HSS V0.7.0-alpha44 — test only
+Extract ZIP and upload its contents (including catalog/ and Dockerfile) to the HSS repository root. Do not upload the ZIP itself as the application source. Railway test service must use Dockerfile / python server.py, with PORT supplied by Railway. Set HSS_ADMIN_PASSWORD to a private password of at least 12 characters in Railway Variables, never in GitHub. Do not set HSS_INSECURE_TEST in Railway. No commercial deployment: business records remain browser-local, browser and live integration acceptance pending. Use fictional data only.

@@ -1,0 +1,1 @@
+2026-12-18: source alpha38. Handler-level 14 assertions PASS; payment methods 8 PASS; rental validation 10 PASS; invoice 9 PASS; booking static 3 PASS; chat JS syntax PASS. HTTP integration connection refused. Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR; WebKit executable missing. No screenshots, no Dot acceptance, no deployment. BLOCK commercial release.

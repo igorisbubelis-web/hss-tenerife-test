@@ -1,0 +1,1 @@
+PASS: payment_test (16), payment_report (7), acceptance36 (12), invoice_locale (35), locale (1085), payment_method (8), node syntax. Browser and deployment not tested.

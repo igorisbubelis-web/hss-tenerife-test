@@ -1,0 +1,1 @@
+PASS 53 financial/depreciation assertions; 19 QR cases; Node syntax PASS. Chromium blocked by administrator; WebKit missing. Dot QA pending.

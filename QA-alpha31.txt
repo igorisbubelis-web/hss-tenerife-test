@@ -1,0 +1,1 @@
+21 existing test scripts PASS (invoice test rerun after correcting CSS insertion); application JS unchanged from alpha30. Chromium file navigation ERR_BLOCKED_BY_ADMINISTRATOR; WebKit absent. No screenshots or independent QA.

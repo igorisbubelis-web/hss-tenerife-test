@@ -1,0 +1,1 @@
+Alpha42: node syntax PASS; brand42_test PASS; deposit41, payment_method, rental_validation, monthly tests run; Chromium file navigation ERR_BLOCKED_BY_ADMINISTRATOR; WebKit not installed; no screenshots or independent QA.
