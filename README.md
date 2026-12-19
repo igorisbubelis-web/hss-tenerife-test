@@ -1,2 +1,7 @@
-# HSS V0.7.0-alpha44 — test only
-Extract ZIP and upload its contents (including catalog/ and Dockerfile) to the HSS repository root. Do not upload the ZIP itself as the application source. Railway test service must use Dockerfile / python server.py, with PORT supplied by Railway. Set HSS_ADMIN_PASSWORD to a private password of at least 12 characters in Railway Variables, never in GitHub. Do not set HSS_INSECURE_TEST in Railway. No commercial deployment: business records remain browser-local, browser and live integration acceptance pending. Use fictional data only.
+# HSS V0.7.0-alpha57-dot1 · synthetic QA only
+
+Not cleared for production or push to a watched branch. No shared live business storage. Do not enter real customer information.
+
+If a later authorised test deployment is needed, assemble all three batches in one private local tree, verify SHA256SUMS.txt, then verify the actual target branch and preview/PR rules. Never upload the three batches directly to a watched branch. Retain catalog/, index.html, hss-chat.js, server.py and Dockerfile in their original locations.
+
+The app can run locally using the Dockerfile (not independently built) or Python 3.12. To verify the exact test build, /api/version must report V0.7.0-alpha57-dot1 and the index hash must match SHA256SUMS.txt. Never commit passwords or test/live databases.

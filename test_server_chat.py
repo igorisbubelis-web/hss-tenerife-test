@@ -2,7 +2,12 @@ import os, subprocess, tempfile, time, urllib.request as u, urllib.error, http.c
 with tempfile.TemporaryDirectory() as d:
  p=subprocess.Popen(['python','server.py'],env={**os.environ,'PORT':'18765','HSS_DB':d+'/db','HSS_ADMIN_PASSWORD':'synthetic-test-password','HSS_INSECURE_TEST':'1'},stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
  try:
-  time.sleep(.5)
+  
+  for attempt in range(50):
+   try:
+    u.urlopen("http://127.0.0.1:18765/api/version",timeout=1).close();break
+   except OSError: time.sleep(.1)
+  else: raise RuntimeError("QA server did not start")
   def client(): return u.build_opener(u.HTTPCookieProcessor(http.cookiejar.CookieJar()))
   def req(c,path,data=None):
    try:

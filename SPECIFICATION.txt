@@ -76,3 +76,25 @@ Alpha42: approved user logo cropped to HSS letters, brand header, blue/orange na
 Alpha43: dedicated admin Home tab, live dashboard with three category shortcuts (services, rentals, property care), category shortcuts open filtered orders, Orders tab resets filter to all. Existing client navigation, tariffs and catalogue unchanged. Logo embedded bytes retained from alpha42. Browser acceptance pending; no commercial deployment.
 
 Alpha44: distinguish missing admin configuration (503) from wrong password (403), wait for initial session before chat requests, replace historical exact-source navigation test with current invariant checks. Live 403 cause not verified.
+Alpha45: removed duplicate nested application tree, corrected HTML title, added /api/version with actual served index SHA-256, disabled caching of HTML and JS. Live GitHub/Railway DNS unavailable; full acceptance not established.
+Alpha46 QA candidate: authenticated weekly browser snapshot to SQLite, ISO UTC week, first snapshot immutable, admin-only listing and retrieval. Triggered on entering admin and hourly while admin page remains open; not unattended server backup, not shared business storage, not durable without mounted volume. Snapshot limit 2 MB; no restore UI, no cross-device reconciliation. Existing tariffs unchanged. Not approved for deployment.
+Alpha47: server retains latest authenticated browser snapshot and runs a 60-second weekly scheduler even without an admin session. First snapshot per ISO UTC week remains immutable. No snapshot until first authenticated upload. This is not shared live business storage; changes not uploaded before browser closure are not included. No cloud/local destination selection, restore UI or verified durable volume. Single-instance QA only; not approved for deployment.
+
+Alpha48: admin-only GET /api/backup/latest returns latest uploaded snapshot and timestamp, independent of immutable weekly archive. Read-only recovery API; no restore UI or shared live storage. HTTP regression passed; Chromium navigation blocked by administrator. Not approved.
+
+Alpha49: admin-only latest server backup JSON download, five localized button labels; no automatic restore or live sync. Mock DOM/API test, HTTP and finance regressions; browser blocked.
+
+Alpha50: authenticated snapshot revision archive, SHA-256 keyed, retains up to 100 distinct snapshots including prior latest before overwrite; admin-only list and retrieval APIs. Rejects nonfinite JSON values. Weekly archives unchanged. No restore UI, no cross-device conflict resolution, no verified durable volume. Retention is a provisional QA design choice, not a user-approved retention policy. Not approved for deployment.
+
+Alpha51: conditional backup writes using SHA-256 and SQLite BEGIN IMMEDIATE; browser refuses initial divergent snapshot and sends If-Match. Legacy unguarded API remains compatible; not full sync, no restore or conflict resolution. English conflict message provisional. Not approved.
+Alpha53-recovery: reconstructed mandatory If-Match (428 missing, 409 stale) from alpha51 plus P1a order search. Original alpha52 unavailable; not byte-identical. Legacy test clients updated. No deployment.
+
+Alpha54: customer register groups existing orders by normalized email and name, or phone and name; missing contacts remain separate. Read-only derived history, not independent customer CRUD. Six grouping cases, search and finance regression. Browser acceptance pending.
+
+Alpha55: category photo cards use existing catalogue illustrations, responsive header and dashboard styling. Navigation, finance, customer grouping and search regressions passed. Visual acceptance pending.
+
+Alpha56: corrected server version and README; updated obsolete deposit prompt regression to verify localized dialog label; chat HTTP test waits for server readiness. No tariff or UI behavior changes. Browser navigation blocked; WebKit absent. Not approved.
+
+Alpha57: admin quoted-order approval/rejection controls restored; explicit role/state transition guard. 98 transition matrix assertions passed. Browser acceptance blocked.
+
+Alpha58-intake: experimental server intake and role-scoped listing; admin imports on login only. No server-side quote/state updates, persistent volume, tariff validation or cross-device browser acceptance yet. Not for deployment.
