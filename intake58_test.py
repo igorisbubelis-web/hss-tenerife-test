@@ -1,0 +1,28 @@
+import os,tempfile,threading,unittest,uuid,json,urllib.request,urllib.error,http.cookiejar
+import server
+class Intake(unittest.TestCase):
+ def test_flow(self):
+  with tempfile.TemporaryDirectory() as d:
+   server.DB=d+'/test.db';server.PASSWORD='fictional-test-password';server.SECURE=False
+   h=server.ThreadingHTTPServer(('127.0.0.1',0),server.Handler);threading.Thread(target=h.serve_forever,daemon=True).start()
+   try:
+    def browser():return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    a,b,c=browser(),browser(),browser()
+    def req(o,p,data=None):
+     r=urllib.request.Request('http://127.0.0.1:'+str(h.server_port)+'/api/'+p,data=None if data is None else json.dumps(data).encode(),headers={'Content-Type':'application/json'})
+     try:
+      with o.open(r) as x:return x.status,json.load(x)
+     except urllib.error.HTTPError as x:return x.code,json.load(x)
+    self.assertEqual(req(a,'order-intake')[0],401)
+    for o in (a,b,c):req(o,'session')
+    order=dict(id=str(uuid.uuid4()),category=0,state=0,terms=True,name='Test',phone='123',email='test@example.test',address='Test',serviceName='TV',date='2026-12-20',price=50,deposit=0)
+    self.assertEqual(req(a,'order-intake',order)[0],201)
+    self.assertEqual(req(a,'order-intake',order)[0],200)
+    self.assertEqual(req(b,'order-intake')[1]['orders'],[])
+    self.assertEqual(req(b,'order-intake',order)[0],409)
+    self.assertEqual(req(c,'login',{'password':server.PASSWORD})[0],200)
+    self.assertEqual(req(c,'order-intake')[1]['orders'],[order])
+    self.assertEqual(req(c,'order-intake',order)[0],403)
+    self.assertEqual(req(a,'order-intake',dict(order,id=str(uuid.uuid4()),state=5))[0],400)
+   finally:h.shutdown();h.server_close()
+if __name__=='__main__':unittest.main()

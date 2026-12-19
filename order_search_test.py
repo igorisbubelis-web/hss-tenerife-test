@@ -1,0 +1,3 @@
+from pathlib import Path
+import subprocess
+s=Path('index.html').read_text(); fn=s[s.index('function orderSearchMatch'):s.index('function filterVisibleOrders')]; subprocess.run(['node','-e',fn+'''const a={id:'HSS-12',name:'Živilė Test',phone:'555123',email:'fake@example.invalid',address:'Calle Uno',serviceName:'Rental',date:'2026-12-19'};for(const [q,w] of [['zivile',true],['HSS-12',true],['555123',true],['calle rental',true],['fake@example.invalid',true],['2026-12-19',true],['missing',false],['',true],['zivile missing',false]]){if(orderSearchMatch(a,q)!==w)throw Error(q)} console.log('PASS 9 search cases');'''],check=True);assert 'data-hss-order-id="${esc(o.id)}"' in s;assert 'aria-live="polite"' in s
