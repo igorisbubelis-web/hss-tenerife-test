@@ -1,0 +1,1 @@
+Alpha51: conditional write test PASS; revisions 11 PASS; backup HTTP 11 PASS (fresh DB per suite); latest retrieval PASS; scheduler 5 PASS; finance 8 PASS; recovery mock 6 PASS; JS syntax PASS. Browser navigation failed; no visual acceptance. Legacy unguarded writes remain possible.

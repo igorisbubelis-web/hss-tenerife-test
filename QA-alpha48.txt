@@ -1,0 +1,1 @@
+PASS: backup HTTP 11 assertions; latest retrieval 6 assertions; scheduler 5 assertions; deployment structure and 37 WebP; JS syntax. Chromium ERR_BLOCKED_BY_ADMINISTRATOR; WebKit not run; Dot and live deployment not verified. No tariff changes.

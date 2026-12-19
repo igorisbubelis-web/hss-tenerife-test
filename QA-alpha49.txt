@@ -1,0 +1,1 @@
+PASS HTTP 11+6, scheduler 5, finance 8, mock UI 6, JS syntax. Chromium blocked by administrator; WebKit executable missing. No live deployment or Dot QA.

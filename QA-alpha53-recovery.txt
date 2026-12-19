@@ -1,0 +1,1 @@
+Mandatory 4 PASS; backup 11 PASS; conflict PASS; revisions 11 PASS; latest PASS; scheduler 5 PASS; finance 8 PASS; search 9 PASS; chat JS syntax PASS. Browser and Dot not tested.
