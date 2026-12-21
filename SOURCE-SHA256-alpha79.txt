@@ -1,0 +1,3 @@
+508f6c36ec7a35a037fe8c611dcb90752ebbf286d7f34b66047e9ac84bcaeffe  index.html
+1c5133dcf61099ae0c0ed5190cb8e6389977bffba92a3eca9242607ec7543a37  SPECIFICATION.txt
+ad021e22cc2e52509112007239cff51657d252a1b65a118e371de4a6d8174dcd  /mnt/data/HSS-alpha78-layout-draft.zip
