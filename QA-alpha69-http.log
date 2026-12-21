@@ -1,0 +1,67 @@
+.127.0.0.1 - - [21/Dec/2026 02:58:18] "GET /api/order-intake HTTP/1.1" 401 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 400 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 400 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 02:58:18] "POST /api/order-intake HTTP/1.1" 400 -
+.127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 401 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 400 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 400 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 400 -
+.127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 404 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 404 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 404 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 02:58:19] "GET /api/order-intake HTTP/1.1" 200 -
+.
+----------------------------------------------------------------------
+Ran 4 tests in 1.736s
+
+OK

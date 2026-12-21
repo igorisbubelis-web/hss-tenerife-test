@@ -98,3 +98,54 @@ Alpha56: corrected server version and README; updated obsolete deposit prompt re
 Alpha57: admin quoted-order approval/rejection controls restored; explicit role/state transition guard. 98 transition matrix assertions passed. Browser acceptance blocked.
 
 Alpha58-intake: experimental server intake and role-scoped listing; admin imports on login only. No server-side quote/state updates, persistent volume, tariff validation or cross-device browser acceptance yet. Not for deployment.
+
+Alpha59-p1: remove promotional carousel; move chat and WhatsApp to primary navigation; after successful admin rental approval open existing receipt dialog for first allocated unit with positive deposit. Multi-unit consolidated receipt and browser acceptance remain pending. No tariff changes.
+Internal QA only. Sequential receipt dialogs for all allocated units; prefill outstanding deposit. Admin polls new intake every five seconds, deduplicates by ID and preserves existing local orders. Not bidirectional sync; server-side state updates remain missing. Recovery mock updated for intake API and local order variables; no production recovery change. PASS deposit 12, transition 98, finance 8, recovery mock 6, intake HTTP suite, JS syntax. Browser and Dot not verified. No deployment.
+
+Alpha61-p1: Dot HSS-QA-05 server patch integrated. Non-rental terms=false accepted; rental terms=true mandatory. HTTP regression covers both categories, invalid type and ownership. Bidirectional sync remains blocked.
+Alpha62-p1: experimental server-only order transition API with ownership and stale-state checks; non-rental quote/accept/reject tested using isolated cookie jars. Rental acceptance deliberately blocked until server allocation is implemented. UI not wired; no browser acceptance or deployment.
+Alpha63-p1: experimental read-side polling in client session and merging server quote fields for existing pending orders; preserves local invoices, payments and progressed orders. Does not overwrite local pending quote with server state zero. Accepts UI bank payment identifier in server quote validation. Write-side UI integration, conflict reconciliation and client isolation after admin logout remain release blockers. Mock tests are not browser acceptance.
+
+Alpha64-p1: quote UI writes to server before local mutation; HTTP failures leave local quote unchanged. Legacy local-only orders cannot be quoted online until migrated. Acceptance/rejection UI and invoice reconciliation pending.
+
+Alpha65-recovery-p1: rebuilt from verified alpha64, not the previously reported unavailable alpha65. Online pending accept/reject writes server first, duplicate clicks guarded. Online rental acceptance remains blocked by server; local invoice reconciliation and later lifecycle sync remain pending. No deployment.
+
+Alpha66-p1: close SQLite connections on normal and exceptional exit while retaining commit/rollback semantics. No tariff or UI changes. Browser acceptance blocked; no deployment.
+Alpha67-p1: restore customer order cards from current server-session response, filtered by category; clear customer view on admin login/logout, preserve local history, and show newly submitted orders immediately. Offline file mode retains local demo behavior. This fixes the empty client list but does not isolate localStorage from a shared-device user, reconcile invoices, or implement rental allocation. Browser acceptance blocked. No deployment.
+Alpha68-p1: clear chat transcript, recipient and draft on role switch; invalidate in-flight chat read/send UI callbacks by epoch. Does not resolve live CHAT 403 or shared localStorage isolation. Mock regression only; no browser acceptance or deployment.
+Alpha69-p1: validate rental date ranges, individual item identifiers, quantities, day counts and aggregate bounds on server intake and quote. Custom-only requests retain valid date range requirement. Quotes changing aggregate dates without matching item periods are rejected; editing individual dates on server is not implemented. Legacy malformed rental orders may require manual correction. Server inventory allocation and invoice synchronization remain blocked. No tariff changes. No deployment.
+
+Alpha70-p1: pure server allocation planner, deterministic unit selection, inclusive overlap, out and retired exclusion, duplicate ID rejection, no partial mutation. Not wired to HTTP or authoritative inventory persistence; rental acceptance remains blocked. 5 unittest cases and 8 finance assertions passed.
+Internal draft alpha71-p1. QA-08 partial: server creates shared pro forma snapshot; seller and detailed tax breakdown not yet integrated; payment remains local. QA-09 partial: admin 2->3->4 server transitions, polling merges forward state. State 5 remains local. QA-07 remains blocked; no unsafe bypass. No browser or Dot acceptance. 7 unittest tests passed (transition71, allocation70, rental69), 8 sync mock assertions, JS syntax and Python compilation passed. No deployment. Not a release candidate.
+
+Alpha72 REPEP draft: admin-only server billing settings, explicit regime selection, server pro forma tax snapshot and exemption label. No statutory invoice, IRPF retention, payment sync, settings retrieval, or rental allocation integration yet. Existing invoices unchanged. Browser and independent QA pending.
+
+Alpha74 brand draft: approved new original logo, cropped header asset, navy/cyan theme, serif title, coastal crop of previous illustration, no business logic changes.
+
+Alpha75: allowlisted brand WebP HTTP delivery, Docker COPY brand, aligned version/theme, removed dangling manifest reference (no manifest supplied). 13 unittest tests passed; Chromium navigation blocked by administrator; WebKit absent. No release.
+
+Alpha76: admin-only GET billing settings; load authoritative seller settings on admin entry, including fresh browser profile. HTTP isolated sessions tested; no tariff changes. Chromium blocked, WebKit absent; rental allocation and statutory invoice remain blocked.
+
+Alpha77: separate private custom inquiry register, five-language UI, up to five compressed JPEG photos, WhatsApp/mailto links, session owner access. No conversion to order or automatic notifications yet. Browser and image decoding security audit pending.
+
+Alpha78 layout draft: latest approved mockup 9fb6817d-5254-4764-a109-abf92fde76c1. Client category order Services/Rentals/Property Care, blue/purple/teal, red request CTA, right-side responsive request panel, contact-specific required fields, photo previews, quick category navigation. Removed accidentally embedded inquiry script from printable invoice template. Server business logic unchanged except version. 13 selected server tests passed. Browser navigation blocked by administrator; no visual acceptance, no full mockup parity, no deployment.
+
+Alpha79: original user logo bytes preserved, header crop of HSS letters only, horizontal header, approved illustration photographic crops for three cards and coastal background, side panel, six quick links (orders/contact instead of separate invoice/account screens; these are not yet implemented), footer with configured WhatsApp only, no fictitious contacts or insurance claims. Visual parity NOT accepted: background crop is not full panorama, browser blocked at both 1648 and 390. Selected 13 server regressions passed; no independent QA or deployment. Illustrations derived from approved mockup. No tariff changes.
+
+Alpha80: fixed explicit HTTP allowlist for four approved layout images; corrected stale server version and header category order; added separate client-only pro forma list and account order overview (not full account management). Original logo unchanged. 12 selected unittest tests passed; browser blocked at 1648 and 390. Visual acceptance remains blocked. No deployment.
+
+Alpha81: QA-11 admin header wrap and min-width correction; QA-12 request close button, three contact radio options, removable photo previews and description counter. Selected 15 server regressions passed. Browser parity, rental allocation and invoice details remain unverified/unfixed. No deployment.
+
+Alpha82: server pro forma snapshot retains job/item quantities, gross line amounts and explicit agreed-price adjustment, preserving total and tax cents. Detail is derived from submitted estimate, not independently tariff-certified. Added localized Prices and Contact navigation and removed simultaneous Home/Services active state. Contact scrolls to configured footer, not a full contact page. 13 selected unittest tests passed, JS syntax and Python compile passed. Rental 409, panoramic fidelity and independent browser acceptance remain blocked.
+
+Alpha83: authoritative SQLite rental units and reservations, admin-only register and lifecycle, atomic confirmation and conflict check, concurrent HTTP test. Agreed deposit allocated equally in cents, not collected; server deposit operations and per-unit revenue attribution pending. Online manual rental disabled until authoritative integration; legacy local inventory/history requires migration and must not be used for production. Existing prices unchanged. Browser and Dot QA pending.
+
+Alpha84: admin-only atomic rental-deposit API; receipt/refund/retention with idempotency and audit; agreed rental gross allocated by item weights to cents. Rental refresh signals changed data. Existing alpha83 reservations with financialPending require reconciliation; no automatic migration. Browser and independent QA pending.
+
+alpha85 partial: strict numeric rental item validation, Decimal error rollback, server inventory acquisition projection into local finance ledger, desktop CSS spacing. Projection is not a standalone server expense journal; legacy reconciliation and duplicate legacy expense review remain required. Not approved for deployment. No exact design acceptance or browser verification.
+
+Alpha86: reference-derived panorama and desktop layout adjustments. Inpainted hidden areas are approximations, not original clean photograph. Visual acceptance pending.
+
+Alpha87 partial: QA-17 required numeric price and object; QA-20 exclude server purchase projection from unit operating costs. QA-18 manual expense authority, QA-19 migration, dialog and full regression remain open.
+
+Alpha88 partial: admin POST /api/rental-reconcile {id: order UUID, apply: false} previews historical pending rental allocation; apply:true explicitly commits audited correction. Only all-pending zero-price reservations with matching unit kinds, quantities, dates and valid invoice total qualify. Repeat returns stored audit. No automatic migration; original alpha83 DB migration and UI still require QA. New test simulates pending reservation on isolated DB. Server expense register, grouped deposit dialog, deferred rendering and old regressions remain open. No deployment.
