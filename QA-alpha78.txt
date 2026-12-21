@@ -1,0 +1,1 @@
+13 selected unittest tests PASS (inquiry77, billing76, payment73, allocation70, repep72). Node syntax both scripts PASS. Python compile PASS. Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR. No WebKit or Dot acceptance.

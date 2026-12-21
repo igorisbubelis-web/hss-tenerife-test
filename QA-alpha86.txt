@@ -1,0 +1,1 @@
+Visual-only Chromium 1648x928 set_content with embedded assets, simulated storage and unavailable API. Request CTA opened. No server regression or exact visual acceptance. Panorama reconstructed from approved mockup; obscured regions approximated.
