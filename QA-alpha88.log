@@ -1,0 +1,44 @@
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-unit HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-unit HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-reconcile HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-reconcile HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-reconcile HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-reconcile HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-deposit HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-state HTTP/1.1" 403 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-state HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/rental-state HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 18:21:39] "GET /api/rental-register HTTP/1.1" 200 -
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.716s
+
+OK

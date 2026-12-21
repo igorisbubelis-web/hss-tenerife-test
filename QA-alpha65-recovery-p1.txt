@@ -1,0 +1,2 @@
+Verified source alpha64 SHA dfa2c069038046f30476cce2880df3d2e2b5606b88d72d64167d72ea24e307a0
+PASS 7 state mock, 8 quote mock, 8 sync mock, 8 finance, 2 HTTP unittest cases; JS syntax PASS. Chromium launch timeout; WebKit absent. No Dot QA. Online rental acceptance remains blocked; invoice reconciliation pending.

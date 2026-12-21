@@ -1,0 +1,13 @@
+chromium BLOCKED/FAIL Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/hss69/index.html
+Call log:
+  - navigating to "file:///tmp/hss69/index.html", waiting until "load"
+
+webkit BLOCKED/FAIL BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/webkit-2227/pw_run.sh
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝

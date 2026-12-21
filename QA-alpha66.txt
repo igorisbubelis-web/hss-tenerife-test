@@ -1,0 +1,1 @@
+4 unittest cases OK; finance 8, state mock 7, quote mock 8, sync mock 8, scheduler 5 assertions PASS. Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR. No Dot QA.

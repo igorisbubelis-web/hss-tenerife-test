@@ -1,0 +1,2 @@
+1648 Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://hss.test/\nCall log:\n  - navigating to "http://hss.test/", waiting until "load"\n')
+390 Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://hss.test/\nCall log:\n  - navigating to "http://hss.test/", waiting until "load"\n')

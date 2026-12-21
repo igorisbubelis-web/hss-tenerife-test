@@ -1,0 +1,1 @@
+2026-12-21: four unittest cases (including HTTP intake/transition suites), 8 finance assertions, 30 JS mock assertions, JS syntax PASS. Chromium file navigation blocked; WebKit missing. 37 WebP files retained. No Dot QA.
