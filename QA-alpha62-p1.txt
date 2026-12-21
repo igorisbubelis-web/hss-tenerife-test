@@ -1,0 +1,116 @@
+127.0.0.1 - - [20/Dec/2026 12:04:53] "GET /api/order-intake HTTP/1.1" 401 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 400 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 400 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 409 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 403 -
+127.0.0.1 - - [20/Dec/2026 12:04:53] "POST /api/order-intake HTTP/1.1" 400 -
+.127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-intake HTTP/1.1" 201 -
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d158a0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15990>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15a80>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15c60>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15b70>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15d50>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15e40>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16110>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16200>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16020>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d165c0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d166b0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d162f0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d163e0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d164d0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d15f30>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d167a0>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16890>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16980>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16a70>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16b60>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/hss61/server.py:113: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc994d16c50>
+  row=c.execute('SELECT owner,payload FROM order_intake WHERE id=?',(d['id'],)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 403 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 403 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-intake HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 403 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/order-intake HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "POST /api/order-transition HTTP/1.1" 409 -
+127.0.0.1 - - [20/Dec/2026 12:04:54] "GET /api/order-intake HTTP/1.1" 200 -
+.
+----------------------------------------------------------------------
+Ran 2 tests in 1.167s
+
+OK
