@@ -1,0 +1,1 @@
+6 visibility mock/static, 8 sync mock, 7 state mock, 8 quote mock, 8 finance assertions PASS; 3 HTTP/connection unittest cases OK; JS syntax PASS. Chromium ERR_BLOCKED_BY_ADMINISTRATOR; WebKit missing. No independent Dot QA.

@@ -1,0 +1,11 @@
+test_atomic_plan (allocation70_test.Allocation.test_atomic_plan) ... ok
+test_boundary (allocation70_test.Allocation.test_boundary) ... ok
+test_overlap (allocation70_test.Allocation.test_overlap) ... ok
+test_retired_duplicate_custom (allocation70_test.Allocation.test_retired_duplicate_custom) ... ok
+test_cases (rental69_test.RentalPeriods.test_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+PASS 8 finance assertions
