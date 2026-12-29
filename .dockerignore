@@ -1,4 +1,9 @@
-README.txt
-Dockerfile
-nginx.conf
 .git
+.env*
+*.sqlite*
+*.db
+*.enc
+*.key
+*.lock
+__pycache__
+.venv

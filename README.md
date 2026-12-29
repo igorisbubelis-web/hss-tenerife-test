@@ -1,7 +1,5 @@
-# HSS V0.7.0-alpha57-dot1 · synthetic QA only
+# HSS ONLINE – FIX29 test candidate
 
-Not cleared for production or push to a watched branch. No shared live business storage. Do not enter real customer information.
+Consolidated market pricing, stock queue, care visits, unpaid orders, deposit and dashboard updates. Fictional data only. NOT ACCEPTED for production. Independent browser, fiscal and integration acceptance pending. Do not merge or deploy before approval.
 
-If a later authorised test deployment is needed, assemble all three batches in one private local tree, verify SHA256SUMS.txt, then verify the actual target branch and preview/PR rules. Never upload the three batches directly to a watched branch. Retain catalog/, index.html, hss-chat.js, server.py and Dockerfile in their original locations.
-
-The app can run locally using the Dockerfile (not independently built) or Python 3.12. To verify the exact test build, /api/version must report V0.7.0-alpha57-dot1 and the index hash must match SHA256SUMS.txt. Never commit passwords or test/live databases.
+Runtime files are from HSS-FIX29-MARKET-MERGED-NEPRIIMTAS.zip, SHA-256 320fe9d7c922d5b4b37809c7f1928cea713fcd38e57b275df2a3e5bc59b47367. Private QA evidence and data intentionally excluded.
